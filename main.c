@@ -6,8 +6,8 @@ int main(void)
 {
     int i;
     int data[NUM];
-    int max = 0;
-    int min = 0;
+    int max = -65536;
+    int min = 65536;
     scanf("%d", &data[0]);
     for (i = 1; i < NUM; i++)
     {
